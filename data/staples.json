@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "items": [
     {
@@ -784,6 +784,23 @@
       "visited": false,
       "note": "コーナン相模原小山モール 2階。2026-11-25 開店",
       "minutes": 15
+    },
+    {
+      "id": "machida-shikisainomori-yakushiike",
+      "name": "町田薬師池公園四季彩の杜",
+      "category": "kouen",
+      "area": "町田",
+      "station": "町田駅（バス）",
+      "access": "橋本→町田（JR横浜線 約15分）→町田バスセンターから神奈中バス 約20分（薬師池・薬師ヶ丘 下車）→徒歩",
+      "minutes": 50,
+      "summary": "薬師池を囲む町田の公園。季節ごとに花の見頃情報が出て、秋は紅葉まつりで夜のライトアップもある。",
+      "best": "11月中旬〜下旬の紅葉",
+      "url": "https://machida-shikisainomori.com/",
+      "checkedAt": "2026-11-30",
+      "firstSeen": "2026-10-27",
+      "from": "feed",
+      "visited": false,
+      "note": null
     }
   ]
 }
