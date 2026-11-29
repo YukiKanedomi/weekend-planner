@@ -2002,7 +2002,8 @@
       "caveats": "講演・トークショーは入城券とは別に聴講券や整理券（抽選）が必要なものがある。混雑が見込まれる",
       "image": "https://www.shiroexpo.jp/img/facebook_202610.jpg?timestamp=20260408",
       "foundAt": "2026-11-30",
-      "pick": false
+      "pick": false,
+      "usual": "みなとみらい・中華街"
     },
     {
       "id": "2026-11-30-snoopy-ice-arena",
@@ -2038,7 +2039,8 @@
       "caveats": "雨天・荒天は中止（公式サイトで告知）。料金は公式ページで要確認。初心者向けスケート教室（3,500円/60分）は完全予約制",
       "image": "https://gbp.minamimachida-grandberrypark.com/icearena2026/img/ogp.jpg",
       "foundAt": "2026-11-30",
-      "pick": false
+      "pick": false,
+      "usual": "町田"
     }
   ]
 }
