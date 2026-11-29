@@ -22,7 +22,7 @@ const Icon = ({ k, className = '' }) => (
   <svg className={`ic ${className}`} viewBox="0 0 24 24" aria-hidden="true">{ICONS[k]}</svg>
 )
 
-const SCOOP = { openday: '一般公開', local: '地元の催し', staple: '定番のお知らせ' }
+const SCOOP = { openday: '一般公開', local: '地元の催し', staple: '定番のお知らせ', wadai: '話題の新スポット' }
 
 export default function App() {
   const feed = feedData, staples = staplesData

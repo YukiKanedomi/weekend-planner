@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-11-24"
+    "updated": "2026-11-29"
   },
   "items": [
     {
@@ -767,6 +767,23 @@
       "from": "feed",
       "visited": false,
       "note": null
+    },
+    {
+      "id": "crane-yokocho-kiwami-sagamihara",
+      "name": "クレーン横丁 極 相模原小山店",
+      "category": "taiken",
+      "area": "相模原（南橋本）",
+      "station": "南橋本駅",
+      "access": "橋本→南橋本（JR相模線 1駅・約3分）→徒歩約7分",
+      "summary": "クレーンゲーム600台の専門店。「単一会場におけるクレーンゲーム機の最多数」でギネス世界記録に認定（2026年11月25日）。景品は約1,400種類で、日用品や食品もある。営業は10:00〜22:00（2026年11月調査時点）。",
+      "best": "雨の日・買い物のついで",
+      "url": "https://www.fantasy.co.jp/shoplist/shop-1406/",
+      "checkedAt": "2026-11-29",
+      "firstSeen": "2026-11-29",
+      "from": "feed",
+      "visited": false,
+      "note": "コーナン相模原小山モール 2階。2026-11-25 開店",
+      "minutes": 15
     }
   ]
 }
