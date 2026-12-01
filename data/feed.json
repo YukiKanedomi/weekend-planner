@@ -2001,7 +2001,8 @@
       "caveats": "平日（火曜）夜の公演。チケットの購入が必要（ホールのチケットセンター・チケットぴあ。残席は公式で確認）。未就学児は入場不可",
       "image": "https://yokohama-minatomiraihall.jp/static/concertpr/4720/BDMA6IKIyr-k.jpg?20260521",
       "foundAt": "2026-12-02",
-      "pick": false
+      "pick": false,
+      "usual": "みなとみらい・中華街"
     }
   ]
 }
