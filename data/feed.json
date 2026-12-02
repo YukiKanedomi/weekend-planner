@@ -2037,7 +2037,8 @@
       "caveats": "出店は1週目（12/9〜15）と2週目（12/16〜22）で入れ替わる。一部の店はWEB事前予約の受付あり。数量限定品は売り切れあり。クラフトビールの出店あり（酒類は一部）。",
       "image": "https://www.takashimaya.co.jp/image/1124pickup_christmasfestival.png",
       "foundAt": "2026-12-03",
-      "pick": false
+      "pick": false,
+      "usual": "横浜駅周辺"
     },
     {
       "id": "2026-12-03-osanbashi-photogenic-illumination",
@@ -2074,7 +2075,8 @@
       "image": "https://osanbashi.jp/wp-content/uploads/2026/10/IMG_2842-1200x630.jpg",
       "foundAt": "2026-12-03",
       "pick": false,
-      "scoop": "staple"
+      "scoop": "staple",
+      "usual": "みなとみらい・中華街"
     }
   ]
 }
