@@ -1,7 +1,7 @@
 {
   "meta": {
     "area": "橋本駅起点",
-    "updated": "2026-12-02T07:00:00+09:00",
+    "updated": "2026-12-03T07:00:00+09:00",
     "reactions": [
       {
         "date": "2026-11-25",
@@ -2003,6 +2003,78 @@
       "foundAt": "2026-12-02",
       "pick": false,
       "usual": "みなとみらい・中華街"
+    },
+    {
+      "id": "2026-12-03-yokohama-takashimaya-xmas-festival",
+      "type": "food",
+      "title": "YOKOHAMA TAKASHIMAYA CHRISTMAS FESTIVAL（横浜高島屋 8階）",
+      "summary": "横浜高島屋8階の特設会場で開く14日間のクリスマスの食の催し。シュトーレン、スコーン、実演のスウィートポテト、名作絵本のクッキー缶、おさるのジョージの人形焼きなどが並び、週替わりで出店が入れ替わる。",
+      "when": {
+        "from": "2026-12-09",
+        "to": "2026-12-22",
+        "text": "12/9(水)〜12/22(火)（最終日は17:00閉場）"
+      },
+      "place": {
+        "name": "横浜高島屋 8階 特設会場",
+        "area": "横浜駅周辺",
+        "station": "横浜駅"
+      },
+      "access": "橋本→横浜（JR横浜線 約50分。東神奈川で京浜東北線に乗り換える場合あり）→西口すぐ。合計約55分",
+      "minutes": 55,
+      "price": null,
+      "tags": [
+        "スイーツ",
+        "パン",
+        "クリスマス",
+        "百貨店催事"
+      ],
+      "why": "パン・スイーツ巡りの好みに合う。屋内なので雨の週末の切り替え先にもなる。",
+      "source": {
+        "url": "https://www.takashimaya.co.jp/yokohama/topics/christmas_festival_food",
+        "name": "横浜高島屋（公式）",
+        "checkedAt": "2026-12-03"
+      },
+      "caveats": "出店は1週目（12/9〜15）と2週目（12/16〜22）で入れ替わる。一部の店はWEB事前予約の受付あり。数量限定品は売り切れあり。クラフトビールの出店あり（酒類は一部）。",
+      "image": "https://www.takashimaya.co.jp/image/1124pickup_christmasfestival.png",
+      "foundAt": "2026-12-03",
+      "pick": false
+    },
+    {
+      "id": "2026-12-03-osanbashi-photogenic-illumination",
+      "type": "event",
+      "title": "横浜港フォトジェニックイルミネーション2026（大さん橋 屋上）",
+      "summary": "大さん橋の屋上に、青く流れる光の川と横浜の市花・バラの光が並ぶ。みなとみらいの夜景やベイブリッジを360度見渡しながら撮れる。",
+      "when": {
+        "from": "2026-11-01",
+        "to": "2027-02-28",
+        "ongoing": true,
+        "text": "11/1(日)〜2027年2/28(日) 17:00〜22:00"
+      },
+      "place": {
+        "name": "横浜港大さん橋国際客船ターミナル 屋上",
+        "area": "みなとみらい",
+        "station": "日本大通り駅"
+      },
+      "access": "橋本→横浜（JR横浜線 約50分）→日本大通り（みなとみらい線 約5分）→徒歩約10分。合計約70分",
+      "minutes": 70,
+      "price": "無料",
+      "tags": [
+        "イルミ",
+        "夜景",
+        "写真さんぽ",
+        "夜あそび"
+      ],
+      "why": "夜あそび・イルミ撮影・写真さんぽの好みに効く。赤レンガ倉庫のクリスマスマーケットと歩いてはしごできる。",
+      "source": {
+        "url": "https://osanbashi.jp/xo_event/xo_event-19961",
+        "name": "横浜港大さん橋国際客船ターミナル（公式）",
+        "checkedAt": "2026-12-03"
+      },
+      "caveats": "屋外の屋上。海風で冷えるので防寒を。悪天候時の扱いは公式で要確認。",
+      "image": "https://osanbashi.jp/wp-content/uploads/2026/10/IMG_2842-1200x630.jpg",
+      "foundAt": "2026-12-03",
+      "pick": false,
+      "scoop": "staple"
     }
   ]
 }
