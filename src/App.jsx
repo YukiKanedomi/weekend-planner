@@ -22,7 +22,7 @@ const Icon = ({ k, className = '' }) => (
   <svg className={`ic ${className}`} viewBox="0 0 24 24" aria-hidden="true">{ICONS[k]}</svg>
 )
 
-const SCOOP = { openday: '一般公開', local: '地元の催し', staple: '定番のお知らせ', wadai: '話題の新スポット' }
+const SCOOP = { openday: '一般公開', local: '地元の催し', staple: '定番のお知らせ', wadai: '話題の新スポット', sora: '空と季節の暦' }
 
 export default function App() {
   const feed = feedData, staples = staplesData
@@ -271,7 +271,7 @@ function Detail({ item }) {
     <div className="detail">
       <p className="why">{item.why}</p>
       <dl>
-        <dt>{item.when.open ? '買える店' : '行き方'}</dt><dd>{item.access}</dd>
+        <dt>{item.when.open ? '買える店' : item.scoop === 'sora' ? '見かた' : '行き方'}</dt><dd>{item.access}</dd>
         {item.place.station && <><dt>最寄り</dt><dd>{item.place.station}</dd></>}
         {item.caveats && <><dt>注意</dt><dd>{item.caveats}</dd></>}
         {item.tags?.length > 0 && <><dt>タグ</dt><dd>{item.tags.join('・')}</dd></>}
