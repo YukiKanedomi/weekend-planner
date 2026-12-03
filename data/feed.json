@@ -2147,7 +2147,8 @@
       "caveats": "一日乗車券のデジタルチケット（TAMa-GO E-TICKET）は対象外。予定数に達すると早期終了あり。京王れーるランド（多摩動物公園駅）の特別企画展は2027/1/24まで（入館料400円）",
       "image": "https://digitalpr.jp/simg/2822/149706/715_400_202611301106386b0cda2e8e5dc.jpg",
       "foundAt": "2026-12-04",
-      "pick": false
+      "pick": false,
+      "usual": "八王子"
     }
   ]
 }
