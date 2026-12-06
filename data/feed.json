@@ -1974,7 +1974,8 @@
       "caveats": "チケット制（回ごとに購入）。前売が完売したら当日券の販売はなし。インターネットにつながるスマートフォンが必要。開演15分前までに受付。同時開催のマーケットにドリンクのブースあり（酒類かは公式では未確認）",
       "image": "https://realdgame.jp/s/christmas2026/common/images/ogp.jpg",
       "foundAt": "2026-12-07",
-      "pick": false
+      "pick": false,
+      "usual": "みなとみらい・中華街"
     },
     {
       "id": "2026-12-07-winter-wonder-park-yokohama",
@@ -2010,7 +2011,8 @@
       "caveats": "スケートは手袋の着用が必須（会場でも販売）。混雑時は入場制限・時間制限あり。荒天・強風で休止することがある。屋外",
       "image": "https://winterwonderpark.yokohama/img/ogp.png?v=20261104",
       "foundAt": "2026-12-07",
-      "pick": false
+      "pick": false,
+      "usual": "みなとみらい・中華街"
     }
   ]
 }
