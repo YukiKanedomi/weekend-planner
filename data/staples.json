@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-11-30"
+    "updated": "2026-12-07"
   },
   "items": [
     {
@@ -801,6 +801,23 @@
       "from": "feed",
       "visited": false,
       "note": null
+    },
+    {
+      "id": "aquarium-sagamihara",
+      "name": "アクアリウムさがみはら（相模川ふれあい科学館）",
+      "category": "animal",
+      "area": "相模原",
+      "station": "相模原駅",
+      "access": "橋本→相模原（JR横浜線 約4分）→神奈中バス「水郷田名」行き 約28分→徒歩3分。合計約45分",
+      "minutes": 45,
+      "summary": "相模川の源流から河口までの生きものを見せる小さな水族館。季節ごとの企画展や工作のワークショップがあり、近場の雨の日の行き先になる。",
+      "best": null,
+      "url": "https://sagamigawa-fureai.com/",
+      "checkedAt": "2026-12-07",
+      "firstSeen": "2026-11-16",
+      "from": "feed",
+      "visited": false,
+      "note": "2027年1月から入館料改定（公式のお知らせ）"
     }
   ]
 }
