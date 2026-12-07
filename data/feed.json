@@ -2047,7 +2047,8 @@
       "caveats": "雨天などで点灯時間や内容が変わることがある。混雑の状況により中止になる場合あり（公式より）。週末の夜は混雑が見込まれる。",
       "image": "https://shibuya-aonodokutsu.jp/assets/images/2026og.jpg",
       "foundAt": "2026-12-08",
-      "pick": false
+      "pick": false,
+      "usual": "渋谷・原宿"
     },
     {
       "id": "2026-12-08-closest-full-moon-2026",
