@@ -82,6 +82,9 @@ Log "mark-usual: exit=$($m.code) $($m.out.Trim())"
 $a = Run 'node' @('scripts/apply-reactions.mjs')
 Log "apply-reactions: exit=$($a.code) $($a.out.Trim())"
 
+$y = Run 'node' @('scripts/annual-sync.mjs')
+Log "annual-sync: exit=$($y.code) $($y.out.Trim())"
+
 # 2a. validate; on failure restore data/ and stop
 $v = Run 'node' @('scripts/validate-data.mjs')
 if ($v.code -ne 0) {

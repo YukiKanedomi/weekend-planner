@@ -243,7 +243,7 @@ function Row({ item, today, i }) {
         <div className="body">
           <div className="eyebrow" style={{ color: t.hex }}>{isNew && <i className="new" title="今朝追加" />}{t.label} · {item.when.text}</div>
           <h4>{item.title}</h4>
-          <div className="meta">{item.scoop && <span className="scoop">{SCOOP[item.scoop]}</span>}{item.usual && <span className="usual">いつもの街</span>}{item.reacted && <span className="usual">反応から</span>}<b>{item.place.name}</b>{item.price ? ` · ${item.price}` : ''}</div>
+          <div className="meta">{item.scoop && <span className="scoop">{SCOOP[item.scoop]}</span>}{item.usual && <span className="usual">いつもの街</span>}{item.reacted && <span className="usual">反応から</span>}{item.tags?.includes('やりたいこと') && <span className="usual">やりたいこと</span>}<b>{item.place.name}</b>{item.price ? ` · ${item.price}` : ''}</div>
           <div className="sum">{item.summary}</div>
         </div>
         <Thumb item={item} />
