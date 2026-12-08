@@ -17,6 +17,7 @@ const ICONS = {
   pin: <><path d="M12 21s-7-5.2-7-11a7 7 0 0 1 14 0c0 5.8-7 11-7 11z" /><circle cx="12" cy="10" r="2.5" /></>,
   ext: <path d="M14 5h5v5M19 5l-8 8M17 13v5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h5" />,
   chev: <path d="M6 9l6 6 6-6" />,
+  x: <path d="M6 6l12 12M18 6L6 18" />,
 }
 const Icon = ({ k, className = '' }) => (
   <svg className={`ic ${className}`} viewBox="0 0 24 24" aria-hidden="true">{ICONS[k]}</svg>
@@ -59,76 +60,85 @@ export default function App() {
 
 /* ---------------- 新着 ---------------- */
 
+const isFree = (it) => /^(入場|入館|観覧|参加|見学)?無料/.test(it.price || '')
+// 一覧に出す短い日付。くわしい日時（when.text）は開いた先で見せる
+function dateLabel(it, today) {
+  const f = parseYmd(it.when.from), t = parseYmd(it.when.to)
+  if (it.when.open) return f <= today ? '発売中' : `${md(f)}発売`
+  if (ymd(f) === ymd(t)) return `${mdw(f)}だけ`
+  if (f <= today) { const left = daysBetween(today, t); return left === 0 ? '今日まで' : left === 1 ? '明日まで' : `${mdw(t)}まで` }
+  return `${mdw(f)}〜${mdw(t)}`
+}
+const colorOf = (it) => (it.type === 'event' ? 'var(--season)' : TYPE[it.type].hex)
+const labelOf = (it) => (it.scoop ? SCOOP[it.scoop] : it.tags?.includes('やりたいこと') ? 'やりたいこと' : it.reacted ? '反応から' : it.usual ? 'いつもの街' : '')
+
 function Feed({ feed, today, season }) {
   const [filter, setFilter] = useState('all')
-  const [onlyWeekend, setOnlyWeekend] = useState(false)
-  const items = useMemo(() => (feed?.items ?? []).filter((it) => filter === 'all' || it.type === filter), [feed, filter])
+  const [seg, setSeg] = useState('weekend')
+  const [openItem, setOpenItem] = useState(null)
+  const all = feed?.items ?? []
+  const items = useMemo(() => all.filter((it) => filter === 'all' || it.type === filter), [all, filter])
   const g = useMemo(() => groupFeed(items, today), [items, today])
-  // イチ押しはデータの pick: true。無い・期限切れのときは、今週末に行ける中から橋本に一番近いもの（商品は除く）で代える
-  const pick = useMemo(() => {
-    const all = feed?.items ?? []
-    const cands = all.filter((it) => it.pick && parseYmd(it.when.to) >= today)
-    const chosen = cands.sort((a, b) => a.when.to.localeCompare(b.when.to))[0]
-    if (chosen) return { item: chosen, auto: false }
-    const near = groupFeed(all, today).weekend
-      .filter((it) => !it.when.open && minutesOf(it) != null)
-      .sort((a, b) => minutesOf(a) - minutesOf(b) || a.when.to.localeCompare(b.when.to))[0]
-    return near ? { item: near, auto: true } : null
-  }, [feed, today])
-  // いつもの街（Google マップの記録でよく出かけている街）にある項目。新しく載ったものから
-  const usual = useMemo(() => items
-    .filter((it) => it.usual && !it.when.ongoing && parseYmd(it.when.to) >= today)
-    .filter((it) => !onlyWeekend || g.weekend.includes(it))
-    .sort((a, b) => b.foundAt.localeCompare(a.foundAt) || a.when.to.localeCompare(b.when.to)), [items, today, onlyWeekend, g])
-  const usualAreas = [...new Set(usual.map((it) => it.usual))]
+  // イチ押しはデータの pick: true（長い会期のものも含む）。今週末の先頭に大きく出す
+  const picks = useMemo(() => items
+    .filter((it) => it.pick && parseYmd(it.when.to) >= today && parseYmd(it.when.from) <= g.sun)
+    .sort((a, b) => a.when.to.localeCompare(b.when.to)), [items, today, g])
+  const SEGS = [
+    ['weekend', '今週末', g.weekend], ['next', '来週末', g.nextWeekend], ['later', 'その先', g.later],
+    ['ongoing', '開催中', g.ongoing], ['weekday', '平日に', g.weekdayOnly],
+  ].filter(([k, , list]) => k !== 'weekday' || list.length > 0)
+  const cur = SEGS.find(([k]) => k === seg) ?? SEGS[0]
+  const list = cur[0] === 'weekend' ? cur[2].filter((it) => !picks.includes(it)) : cur[2]
+  const HEAD = {
+    weekend: [`${mdw(g.sat)}・${mdw(g.sun)} に行ける`, ''], next: [`${mdw(g.sat2)}・${mdw(g.sun2)} に行ける`, ''],
+    later: [`${mdw(addDays(g.sun2, 1))} 以降に始まる`, ''], ongoing: ['会期の長いもの', '終わりの近い順'], weekday: ['週末より前に終わる', ''],
+  }[cur[0]]
   const updated = feed?.meta?.updated ? new Date(feed.meta.updated) : null
-  const newToday = (feed?.items ?? []).filter((it) => it.foundAt === ymd(today)).length
+  const newToday = all.filter((it) => it.foundAt === ymd(today)).length
   const staleHours = updated ? (Date.now() - updated.getTime()) / 36e5 : 0
+  const nWeekend = groupFeed(all, today).weekend.length
 
   return (
     <main className="feed">
       <header className="top">
         <div className="brand"><i /> 旬レーダー</div>
-        <div className="base">橋本駅起点{updated && ` · ${md(updated)} ${String(updated.getHours()).padStart(2, '0')}:${String(updated.getMinutes()).padStart(2, '0')} 更新`}</div>
+        <div className="base">{updated && `${mdw(updated)} ${updated.getHours()}:${String(updated.getMinutes()).padStart(2, '0')} 更新 ・ `}橋本駅から</div>
       </header>
-      <section className="today">
-        <div className="date num">{today.getMonth() + 1}.{today.getDate()}<small>{WD[today.getDay()]}</small></div>
-        <div className="lede">
-          {feed ? <>
-            {g.weekend.length > 0 ? <>今週末に行けるものが <b className="num">{g.weekend.length}</b> 件</> : <>この週末の予定はまだありません</>}
-            {newToday > 0 && <><br />今朝 <b className="num">{newToday}</b> 件追加</>}
-          </> : '読み込み中…'}
-        </div>
+      <section className="wk">
+        <h1>{nWeekend > 0 ? <>今週末は <b className="num">{nWeekend}</b> 件</> : '今週末の予定はまだありません'}</h1>
+        {newToday > 0 && <p className="lede">今朝 <b className="num">{newToday}</b> 件を追加しました</p>}
+        <Weather today={today} days={cur[0] === 'next' ? [g.sat2, g.sun2] : [g.sat, g.sun]} />
       </section>
       {staleHours > 36 && (
         <div className="stale">自動更新が止まっているかもしれません。最終更新は {md(updated)} です（ログ: scripts/daily-feed.log）。</div>
       )}
-      <Weather today={today} sat={g.sat} />
 
-      <div className="chips" role="tablist" aria-label="種類で絞る">
-        {[['all', 'すべて'], ['event', '行く'], ['food', '食べる'], ['shop', '買う']].map(([k, l]) => (
-          <button key={k} role="tab" aria-selected={filter === k} className={`chip ${filter === k ? 'on' : ''}`} onClick={() => setFilter(k)}>{l}</button>
+      <div className="seg" role="tablist" aria-label="時期で切り替える">
+        {SEGS.map(([k, l, a]) => (
+          <button key={k} role="tab" aria-selected={cur[0] === k} className={cur[0] === k ? 'on' : ''} onClick={() => setSeg(k)}>{l}{cur[0] !== k && <span className="num">{a.length}</span>}</button>
         ))}
-        <span className="chip-sep" />
-        <button className={`chip q ${onlyWeekend ? 'on' : ''}`} aria-pressed={onlyWeekend} onClick={() => setOnlyWeekend((v) => !v)}>今週末だけ</button>
+      </div>
+      <div className="types" aria-label="種類で絞る">
+        {[['all', 'すべて'], ['event', '行く'], ['food', '食べる'], ['shop', '買う']].map(([k, l]) => (
+          <button key={k} aria-pressed={filter === k} className={filter === k ? 'on' : ''} onClick={() => setFilter(k)}>{l}</button>
+        ))}
       </div>
 
-      {pick && filter === 'all' && !onlyWeekend && <Hero item={pick.item} today={today} auto={pick.auto} label={parseYmd(pick.item.when.from) > g.sun ? '来週末' : '今週末'} />}
-
-      {feed && (
-        <div className="tl">
-          {usual.length > 0 && <Group title="いつもの街で" sub={usualAreas.slice(0, 3).join('・') + (usualAreas.length > 3 ? ' ほか' : '')} items={usual} today={today} limit={3} />}
-          <Group title="今週末に行ける" sub={`${mdw(g.sat)}・${mdw(g.sun)}`} items={g.weekend} today={today} limit={6} empty="この種類では、今週末に行けるものがまだありません。" />
-          {!onlyWeekend && g.weekdayOnly.length > 0 && <Group title="平日のうちに" sub="週末より前に終わるもの" items={g.weekdayOnly} today={today} />}
-          {!onlyWeekend && <Group title="来週末" sub={`${mdw(g.sat2)}・${mdw(g.sun2)}`} items={g.nextWeekend} today={today} />}
-          {!onlyWeekend && <Group title="その先" sub={`${mdw(addDays(g.sun2, 1))} 以降に始まる`} items={g.later} today={today} />}
-          <Group title="開催中（長期）" sub="会期の長いもの・終わりの近い順" today={today} limit={0}
-            items={onlyWeekend ? g.ongoing.filter((it) => it.when.from <= ymd(g.sun) && it.when.to >= ymd(g.sat)) : g.ongoing} />
+      {cur[0] === 'weekend' && picks.length > 0 && (
+        <div className={`rail ${picks.length === 1 ? 'one' : ''}`}>
+          {picks.map((it) => <Big key={it.id} item={it} today={today} onOpen={setOpenItem} />)}
         </div>
       )}
+
+      <section className="list">
+        <div className="sec"><h2>{HEAD[0]}</h2><span>{HEAD[1] || (list.length > 0 ? `${list.length} 件` : '')}</span></div>
+        {list.length === 0 && <p className="empty">{picks.length > 0 && cur[0] === 'weekend' ? 'ほかには、まだありません。' : 'この条件では、まだありません。'}</p>}
+        {list.map((it, i) => <Row key={it.id} item={it} today={today} i={i} onOpen={setOpenItem} />)}
+      </section>
+
       {feed?.meta?.reactions?.length > 0 && (
         <section className="rx">
-          <div className="sec"><h2>反応で<em>変えたこと</em></h2></div>
+          <div className="sec"><h2>反応で変えたこと</h2></div>
           <ul>
             {feed.meta.reactions.map((r, i) => <li key={i}><time className="num">{md(parseYmd(r.date))}</time><span>{r.text}</span></li>)}
           </ul>
@@ -140,147 +150,122 @@ function Feed({ feed, today, season }) {
         <p>天気は Open-Meteo の予報です。毎朝 7 時ごろに自動更新。{season.name}の色で表示しています。</p>
         <FeedbackSetup />
       </footer>
+      {openItem && <Sheet item={openItem} onClose={() => setOpenItem(null)} />}
     </main>
   )
 }
 
-function Weather({ today, sat }) {
+function Weather({ today, days }) {
   const [wx, setWx] = useState(null)
   useEffect(() => {
-    const url = 'https://api.open-meteo.com/v1/forecast?latitude=35.5946&longitude=139.3450&daily=weather_code,temperature_2m_max,precipitation_probability_max&timezone=Asia%2FTokyo&forecast_days=10'
+    const url = 'https://api.open-meteo.com/v1/forecast?latitude=35.5946&longitude=139.3450&daily=weather_code,temperature_2m_max,precipitation_probability_max&timezone=Asia%2FTokyo&forecast_days=14'
     fetch(url).then((r) => r.json()).then((j) => {
       const map = {}
       j.daily.time.forEach((t, i) => { map[t] = { code: j.daily.weather_code[i], tmax: j.daily.temperature_2m_max[i], pop: j.daily.precipitation_probability_max[i] } })
-      setWx({ map, at: new Date() })
-    }).catch(() => setWx({ map: null }))
+      setWx(map)
+    }).catch(() => setWx(null))
   }, [])
-  if (!wx || !wx.map) return null
-  const days = [sat, addDays(sat, 1), addDays(sat, 7), addDays(sat, 8)].filter((d) => d >= today)
-  const isToday = (d) => ymd(d) === ymd(today)
+  if (!wx) return null
+  const shown = days.filter((d) => d >= today && wx[ymd(d)])
+  if (shown.length === 0) return null
   return (
-    <section className="wx" aria-label="週末の天気予報">
-      <div className="wx-row">
-        {days.map((d) => {
-          const w = wx.map[ymd(d)]
-          if (!w) return <div key={ymd(d)} className="wx-cell none"><b>{mdw(d)}</b><span className="t">—</span></div>
-          const { text, icon } = wmo(w.code)
-          return (
-            <div key={ymd(d)} className={`wx-cell ${isToday(d) ? 'is-today' : ''}`} title={text}>
-              <b>{isToday(d) ? '今日' : mdw(d)}</b>
-              <div className="wx-main"><Icon k={icon} /><span className="t num">{Math.round(w.tmax)}°</span></div>
-              <span className={`pop num ${w.pop >= 50 ? 'wet' : ''}`}>降水 {w.pop}%</span>
-            </div>
-          )
-        })}
-      </div>
-      <div className="wx-note">予報 · Open-Meteo · {String(wx.at.getHours()).padStart(2, '0')}:{String(wx.at.getMinutes()).padStart(2, '0')} 取得 · 最高気温と降水確率</div>
-    </section>
+    <div className="wx" aria-label="天気予報">
+      {shown.map((d) => {
+        const w = wx[ymd(d)]
+        const { text, icon } = wmo(w.code)
+        return (
+          <span key={ymd(d)} title={text}>
+            {ymd(d) === ymd(today) ? '今日' : `${md(d)}(${WD[d.getDay()]})`} <Icon k={icon} /> <b className="num">{Math.round(w.tmax)}°</b>
+            {w.pop != null && <em className={w.pop >= 50 ? 'wet' : ''}>雨 {w.pop}%</em>}
+          </span>
+        )
+      })}
+      <small>予報</small>
+    </div>
   )
 }
 
-function Hero({ item, today, label, auto }) {
-  const [open, setOpen] = useState(false)
-  const mins = minutesOf(item)
-  const t = TYPE[item.type]
-  return (
-    <section className="hero-wrap">
-      <div className="sec"><h2>{label}の<em>{auto ? 'いちばん近場' : 'イチ押し'}</em></h2></div>
-      <article className={`hero ${item.image ? 'has-img' : 'no-img'}`} onClick={() => setOpen((v) => !v)}>
-        {item.image && <img src={item.image} alt="" loading="lazy" referrerPolicy="no-referrer" onError={(e) => { e.currentTarget.parentElement.classList.replace('has-img', 'no-img'); e.currentTarget.remove() }} />}
-        <div className="hero-bg num" aria-hidden="true">{md(parseYmd(item.when.from)).replace('/', '.')}{item.when.open ? <span>〜</span> : <><span>→</span>{md(parseYmd(item.when.to)).replace('/', '.')}</>}</div>
-        {mins && <div className="min"><span className="n num">{mins}</span><span className="u">分</span></div>}
-        <div className="ov">
-          <div className="eyebrow">{t.label} · {item.when.text}</div>
-          <h3>{item.title}</h3>
-          <p>{item.place.name}{item.price ? ` · ${item.price}` : ''}</p>
-        </div>
-      </article>
-      {open && <Detail item={item} />}
-    </section>
-  )
-}
-
-// limit を渡すと先頭 limit 件だけ見せ、残りは「ほかN件を表示」で開く（0 なら見出しだけの畳んだ枠）
-function Group({ title, sub, items, today, empty, limit }) {
-  const [all, setAll] = useState(false)
-  if (items.length === 0 && !empty) return null
-  const shown = all || limit == null ? items : items.slice(0, limit)
-  const rest = items.length - shown.length
-  return (
-    <section className="group">
-      <div className="day"><b>{title}</b><span>{sub}</span><span className="cnt num">{items.length}</span></div>
-      {items.length === 0 && <p className="empty">{empty}</p>}
-      {shown.map((it, i) => <Row key={it.id} item={it} today={today} i={i} />)}
-      {rest > 0 && (
-        <button className="more" onClick={() => setAll(true)}>
-          {shown.length ? `ほか${rest}件を表示` : `${rest}件を表示`}<Icon k="chev" />
-        </button>
-      )}
-    </section>
-  )
-}
-
-function Row({ item, today, i }) {
-  const [open, setOpen] = useState(false)
-  const mins = minutesOf(item)
-  const t = TYPE[item.type]
-  const from = parseYmd(item.when.from), to = parseYmd(item.when.to)
-  const started = from <= today
-  const left = daysBetween(today, to)
-  const dateLabel = item.when.open
-    ? (started ? '発売中' : `${md(from)}発売`)
-    : started
-    ? (left === 0 ? '今日まで' : left === 1 ? '明日まで' : `${md(to)}まで`)
-    : `${md(from)}(${WD[from.getDay()]})${ymd(from) === ymd(to) ? '' : '〜'}`
-  const isNew = item.foundAt === ymd(today)
-  return (
-    <article className={`row ${open ? 'open' : ''}`} style={{ '--i': i }}>
-      <button className="row-main" onClick={() => setOpen((v) => !v)} aria-expanded={open}>
-        <div className="left">
-          {mins ? <><span className="n num">{mins}</span><span className="u">分</span></> : <span className="n num">—</span>}
-          <span className="dt">{dateLabel}</span>
-        </div>
-        <div className="body">
-          <div className="eyebrow" style={{ color: t.hex }}>{isNew && <i className="new" title="今朝追加" />}{t.label} · {item.when.text}</div>
-          <h4>{item.title}</h4>
-          <div className="meta">{item.scoop && <span className="scoop">{SCOOP[item.scoop]}</span>}{item.usual && <span className="usual">いつもの街</span>}{item.reacted && <span className="usual">反応から</span>}{item.tags?.includes('やりたいこと') && <span className="usual">やりたいこと</span>}<b>{item.place.name}</b>{item.price ? ` · ${item.price}` : ''}</div>
-          <div className="sum">{item.summary}</div>
-        </div>
-        <Thumb item={item} />
-      </button>
-      {open && <Detail item={item} />}
-    </article>
-  )
-}
-
-function Thumb({ item }) {
+function Photo({ item, className }) {
   const [broken, setBroken] = useState(false)
-  const t = TYPE[item.type]
-  if (item.image && !broken) return <img className="thumb" src={item.image} alt="" loading="lazy" referrerPolicy="no-referrer" onError={() => setBroken(true)} />
+  if (item.image && !broken) return <img className={className} src={item.image} alt="" loading="lazy" referrerPolicy="no-referrer" onError={() => setBroken(true)} />
   const d = parseYmd(item.when.from)
   return (
-    <div className="thumb tile" style={{ '--c': t.hex }} aria-hidden="true">
-      <span className="m num">{d.getMonth() + 1}</span>
+    <div className={`${className} tile`} style={{ '--c': colorOf(item) }} aria-hidden="true">
+      <span className="m num">{d.getMonth() + 1}月</span>
       <span className="d num">{d.getDate()}</span>
     </div>
   )
 }
 
-function Detail({ item }) {
+function Big({ item, today, onOpen }) {
+  const mins = minutesOf(item)
   return (
-    <div className="detail">
-      <p className="why">{item.why}</p>
-      <dl>
-        <dt>{item.when.open ? '買える店' : item.scoop === 'sora' ? '見かた' : '行き方'}</dt><dd>{item.access}</dd>
-        {item.place.station && <><dt>最寄り</dt><dd>{item.place.station}</dd></>}
-        {item.caveats && <><dt>注意</dt><dd>{item.caveats}</dd></>}
-        {item.tags?.length > 0 && <><dt>タグ</dt><dd>{item.tags.join('・')}</dd></>}
-      </dl>
-      <div className="src">
-        <span>{item.source.checkedAt.slice(5).replace('-', '/')} に確認 · {item.source.name}</span>
-        <a href={item.source.url} target="_blank" rel="noopener noreferrer" onClick={(e) => e.stopPropagation()}>公式を開く <Icon k="ext" /></a>
+    <button className="big" onClick={() => onOpen(item)}>
+      <Photo item={item} className="ph" />
+      <span className="sh" />
+      <span className="tag">イチ押し</span>
+      {mins && <span className="mins"><b className="num">{mins}</b>分</span>}
+      <span className="tx">
+        <span className="d">{dateLabel(item, today)}</span>
+        <h3>{item.title}</h3>
+        <span className="p">{item.place.area}{isFree(item) ? ' ・ 無料' : ''}</span>
+      </span>
+    </button>
+  )
+}
+
+function Row({ item, today, i, onOpen }) {
+  const mins = minutesOf(item)
+  const label = labelOf(item)
+  return (
+    <article className="row" style={{ '--i': Math.min(i, 8) }}>
+      <button className="row-main" onClick={() => onOpen(item)}>
+        <Photo item={item} className="th" />
+        <div className="body">
+          <div className="d" style={{ color: colorOf(item) }}>{item.foundAt === ymd(today) && <i className="new">新着</i>}{dateLabel(item, today)}</div>
+          <h4>{item.title}</h4>
+          <div className="m2"><b>{item.place.area}</b>{label ? ` ・ ${label}` : ''}{isFree(item) ? ' ・ 無料' : ''}</div>
+        </div>
+        <div className="rm">{mins ? <><b className="num">{mins}</b><span>分</span></> : null}</div>
+      </button>
+    </article>
+  )
+}
+
+// 項目を押すと下から出るシート。くわしい日時・説明・行き方・料金・出典はここにまとめる
+function Sheet({ item, onClose }) {
+  const mins = minutesOf(item)
+  useEffect(() => {
+    const onKey = (e) => { if (e.key === 'Escape') onClose() }
+    window.addEventListener('keydown', onKey)
+    const prev = document.body.style.overflow
+    document.body.style.overflow = 'hidden'
+    return () => { window.removeEventListener('keydown', onKey); document.body.style.overflow = prev }
+  }, [onClose])
+  return (
+    <div className="dim" onClick={onClose}>
+      <div className="sheet" role="dialog" aria-modal="true" aria-label={item.title} onClick={(e) => e.stopPropagation()}>
+        <div className="sheet-ph">
+          <Photo item={item} className="ph" />
+          {mins && <span className="mins"><b className="num">{mins}</b>分</span>}
+          <button className="close" onClick={onClose} aria-label="閉じる"><Icon k="x" /></button>
+        </div>
+        <div className="in">
+          <div className="d" style={{ color: colorOf(item) }}>{TYPE[item.type].label} ・ {item.when.text}</div>
+          <h3>{item.title}</h3>
+          <p className="sum">{item.summary}</p>
+          <p className="why">{item.why}</p>
+          <dl className="facts">
+            <div><dt>場所</dt><dd>{item.place.name}{item.place.station ? `（${item.place.station}）` : ''}</dd></div>
+            <div><dt>{item.when.open ? '買える店' : item.scoop === 'sora' ? '見かた' : '行き方'}</dt><dd>{item.access}</dd></div>
+            {item.price && <div><dt>料金</dt><dd>{item.price}</dd></div>}
+            {item.caveats && <div><dt>注意</dt><dd>{item.caveats}</dd></div>}
+          </dl>
+          <a className="cta" href={item.source.url} target="_blank" rel="noopener noreferrer">公式を開く <Icon k="ext" /></a>
+          <p className="srcn">{item.source.checkedAt.slice(5).replace('-', '/')} に確認 ・ {item.source.name}</p>
+          {feedbackReady() && <Feedback item={item} />}
+        </div>
       </div>
-      {feedbackReady() && <Feedback item={item} />}
     </div>
   )
 }
