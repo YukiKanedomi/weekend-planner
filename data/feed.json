@@ -2122,7 +2122,8 @@
       "caveats": "土日祝と特定日は日時指定のチケットが必要（公式サイトのチケット欄から購入）。平日券は日時指定なし。会場内は現金不可（キャッシュレスのみ）。暗い空間・光の点滅・大きな音の演出あり。所要約60〜90分",
       "image": "https://ericcarleimmersive.jp/assets/v56/social-photo.jpg",
       "foundAt": "2026-12-09",
-      "pick": false
+      "pick": false,
+      "usual": "横浜駅周辺"
     },
     {
       "id": "2026-12-09-kiyoken-jumbo-shiumai-mini-xmas",
@@ -2157,7 +2158,8 @@
       "caveats": "予約限定。店舗予約は12/20(日)まで（予定数に達し次第終了）。セレオ八王子店は公式サイトからのWEB予約ができないので店頭で予約。通信販売（冷凍）は12/20(日)14時まで。当日販売は12/24・25に本店ショップなど5店のみ。冷蔵品の賞味期限は製造日を含め11日",
       "image": null,
       "foundAt": "2026-12-09",
-      "pick": false
+      "pick": false,
+      "usual": "八王子"
     },
     {
       "id": "2026-12-09-cheesegarden-strawberry-langue-de-chat",
