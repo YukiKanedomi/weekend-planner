@@ -2230,7 +2230,8 @@
       "image": null,
       "foundAt": "2026-12-10",
       "scoop": "openday",
-      "pick": true
+      "pick": true,
+      "usual": "町田"
     },
     {
       "id": "2026-12-10-venchi-xmas-popup-lumine-yokohama",
@@ -2265,7 +2266,8 @@
       "caveats": "会期は12/17(木)まで（平日が中心）。品切れの場合あり。ルミネの公式サイトは調査日に緊急メンテナンス中で、ルミネ側の告知は未確認。",
       "image": "https://venchi.co.jp/photo/news/202612011615053216.jpg",
       "foundAt": "2026-12-10",
-      "pick": false
+      "pick": false,
+      "usual": "横浜駅周辺"
     },
     {
       "id": "2026-12-10-puroland-pompomsugiruyo-ten",
@@ -2301,7 +2303,8 @@
       "caveats": "入園には来場予約とパスポートが必要。9か所のうち2か所は4F「館のレストラン」の利用者のみ。展示がパスポートだけで見られるかは公式に明記なし（有料・予約の注記もなし）。休館日あり。一部グッズは売り切れ表示。",
       "image": "https://www.puroland.jp/wp-content/uploads/2026/02/event-campaign_pompomsugiruyo_main-840x630.jpg",
       "foundAt": "2026-12-10",
-      "pick": false
+      "pick": false,
+      "usual": "多摩センター"
     }
   ]
 }
