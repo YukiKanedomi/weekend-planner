@@ -2372,7 +2372,8 @@
       "caveats": "公式カレンダーに会期のみ掲載。入場料・展示フロアは調査日時点で未掲載",
       "image": null,
       "foundAt": "2026-12-12",
-      "pick": false
+      "pick": false,
+      "usual": "町田"
     }
   ]
 }
