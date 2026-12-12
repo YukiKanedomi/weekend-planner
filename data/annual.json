@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "items": [
     {
@@ -12,6 +12,16 @@
       "from": "2027-01-02",
       "to": "2027-01-11",
       "url": "https://www.odakyu-dept.co.jp/machida/event/"
+    },
+    {
+      "key": "TIGER&BUNNY企画展ずっと相棒。（東京アニメセンター渋谷）|東京アニメセンター in DNP PLAZA SHIBUYA（渋谷モディ 2F）",
+      "title": "TIGER & BUNNY 企画展 ずっと相棒。（東京アニメセンター 渋谷）",
+      "place": "東京アニメセンター in DNP PLAZA SHIBUYA（渋谷モディ 2F）",
+      "area": "渋谷",
+      "minutes": 55,
+      "from": "2027-01-22",
+      "to": "2027-02-28",
+      "url": "https://tokyoanimecenter.jp/event/tigerandbunny/"
     },
     {
       "key": "ゼルダの伝説周年コンサート東京公演（東京ガーデンシアター）|東京ガーデンシアター",
@@ -712,6 +722,16 @@
       "from": "2026-12-26",
       "to": "2026-12-27",
       "url": "https://realdgame.jp/s/christmas2026/"
+    },
+    {
+      "key": "年中行事「正月飾り」＠こもれびの里（国営昭和記念公園）|国営昭和記念公園 こもれびの里",
+      "title": "年中行事「正月飾り」＠こもれびの里（国営昭和記念公園）",
+      "place": "国営昭和記念公園 こもれびの里",
+      "area": "立川",
+      "minutes": 45,
+      "from": "2026-12-26",
+      "to": "2027-01-07",
+      "url": "https://www.showakinen-koen.jp/event/77016/"
     }
   ]
 }

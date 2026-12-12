@@ -2298,7 +2298,8 @@
       "caveats": "1/22(金)と土日祝は日時指定の前売入場制（ローチケで12/24(木)18:00から先着販売）。当日券は前売の残りがある場合のみ。グリーティング付入場券の抽選は12/13(日)23:59締切。",
       "image": null,
       "foundAt": "2026-12-13",
-      "pick": false
+      "pick": false,
+      "usual": "渋谷・原宿"
     },
     {
       "id": "2026-12-13-showakinen-komorebi-shogatsu",
@@ -2333,7 +2334,8 @@
       "image": "https://www.showakinen-koen.jp/wp-content/uploads/2026/11/1227-22-12.jpg",
       "foundAt": "2026-12-13",
       "pick": false,
-      "scoop": "staple"
+      "scoop": "staple",
+      "usual": "立川"
     }
   ]
 }
