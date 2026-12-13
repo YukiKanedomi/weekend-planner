@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-07"
+    "updated": "2026-12-14"
   },
   "items": [
     {
@@ -818,6 +818,23 @@
       "from": "feed",
       "visited": false,
       "note": "2027年1月から入館料改定（公式のお知らせ）"
+    },
+    {
+      "id": "play-museum",
+      "name": "PLAY! MUSEUM",
+      "category": "tenji",
+      "area": "立川",
+      "station": "立川駅",
+      "access": "橋本→八王子（JR横浜線 約12分）→立川（JR中央線 約10分）→徒歩約8分。合計約35分",
+      "minutes": 35,
+      "summary": "絵本やイラストをテーマに、見て遊べる展覧会を年に数本開く美術館。GREEN SPRINGS の中にあり、カフェとショップも併設。雨の日の近場の行き先になる。",
+      "best": null,
+      "url": "https://play2020.jp/",
+      "checkedAt": "2026-12-14",
+      "firstSeen": "2026-11-09",
+      "from": "feed",
+      "visited": false,
+      "note": "展覧会ごとにオンラインの日時指定券が必要"
     }
   ]
 }
