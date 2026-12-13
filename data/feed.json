@@ -2120,7 +2120,8 @@
       "caveats": "全日程が日時指定制。入場は閉場の30分前まで。年末年始は混雑が見込まれる。",
       "image": "https://prcdn.freetls.fastly.net/release_image/7006/20185/7006-20185-1b56734626950bc21187bc4c8308b338-3512x2484.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "foundAt": "2026-12-14",
-      "pick": false
+      "pick": false,
+      "usual": "みなとみらい・中華街"
     },
     {
       "id": "2026-12-14-play-museum-kogumachan",
@@ -2156,7 +2157,8 @@
       "caveats": "オンラインの日時指定券が必要（館の受付では販売なし）。12/23〜1/31分は販売中、2月分は1/20から。指定の時間枠を過ぎると入場できない。12/22まで休館中。",
       "image": "https://play2020.jp/wp/wp-content/uploads/2026/08/975aaab70dd316872baecac7035aaf23-1280x1600.jpg",
       "foundAt": "2026-12-14",
-      "pick": false
+      "pick": false,
+      "usual": "立川"
     },
     {
       "id": "2026-12-14-zwilling-motomachi-cooking-class",
@@ -2191,7 +2193,8 @@
       "caveats": "要予約（Web予約 https://airrsv.net/motomachi-cookingstudio/calendar 、または店舗へ電話）。定員8名で、空き状況は未確認。キャンセル料は5〜2日前50％・前日当日100％。「大人のおもてなし」は茸と鶏肉の料理を含む。",
       "image": null,
       "foundAt": "2026-12-14",
-      "pick": false
+      "pick": false,
+      "usual": "みなとみらい・中華街"
     },
     {
       "id": "2026-12-14-linde-stollen-2026",

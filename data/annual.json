@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-13"
+    "updated": "2026-12-14"
   },
   "items": [
     {
@@ -614,6 +614,16 @@
       "url": "https://snoopymuseum.tokyo/s/smt/news/detail/10362"
     },
     {
+      "key": "パンどろぼう展（横浜赤レンガ倉庫・巡回の最終会場）|横浜赤レンガ倉庫1号館 2Fスペース",
+      "title": "パンどろぼう展（横浜赤レンガ倉庫・巡回の最終会場）",
+      "place": "横浜赤レンガ倉庫1号館 2Fスペース",
+      "area": "みなとみらい",
+      "minutes": 60,
+      "from": "2026-12-12",
+      "to": "2027-01-11",
+      "url": "https://prtimes.jp/main/html/rd/p/000020185.000007006.html"
+    },
+    {
       "key": "街かどコンサートアルゼンチンタンゴ（ミウィ橋本インナーガーデン）|ミウィ橋本 5階 インナーガーデン",
       "title": "街かどコンサート アルゼンチンタンゴ（ミウィ橋本 インナーガーデン）",
       "place": "ミウィ橋本 5階 インナーガーデン",
@@ -672,6 +682,16 @@
       "from": "2026-12-19",
       "to": "2026-12-20",
       "url": "https://www.shiroexpo.jp/"
+    },
+    {
+      "key": "ツヴィリング横浜元町店クッキングクラス（月の週末レッスン）|ツヴィリング J.A. ヘンケルス横浜元町店 クッキングスタジオ",
+      "title": "ツヴィリング 横浜元町店 クッキングクラス（12月の週末レッスン）",
+      "place": "ツヴィリング J.A. ヘンケルス横浜元町店 クッキングスタジオ",
+      "area": "元町",
+      "minutes": 60,
+      "from": "2026-12-19",
+      "to": "2026-12-26",
+      "url": "https://www.zwilling.com/on/demandware.static/-/Sites-zwilling-jp-Library/default/dw6ea3c053/images/other/2612_motomachi.pdf"
     },
     {
       "key": "香響曲Scentphony（玉川大学WinterIllumination）|玉川大学・玉川学園キャンパス（大学教育棟2014）",
