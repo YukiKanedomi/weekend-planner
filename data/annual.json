@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "items": [
     {
@@ -12,6 +12,16 @@
       "from": "2027-01-02",
       "to": "2027-01-11",
       "url": "https://www.odakyu-dept.co.jp/machida/event/"
+    },
+    {
+      "key": "しぶんぎ座流星群（/(月)の未明が見ごろ・月明かりの影響は小さい）|空の暗い、見晴らしのよい場所（場所は自由）",
+      "title": "しぶんぎ座流星群 2027（1/4(月)の未明が見ごろ・月明かりの影響は小さい）",
+      "place": "空の暗い、見晴らしのよい場所（場所は自由）",
+      "area": "どこでも",
+      "minutes": null,
+      "from": "2027-01-03",
+      "to": "2027-01-04",
+      "url": "https://www.nao.ac.jp/astro/sky/2027/01-topics03.html"
     },
     {
       "key": "TIGER&BUNNY企画展ずっと相棒。（東京アニメセンター渋谷）|東京アニメセンター in DNP PLAZA SHIBUYA（渋谷モディ 2F）",
@@ -674,6 +684,16 @@
       "url": "https://www.takaotozan.co.jp/info/detail.php?q=info6b0d0de8903d7"
     },
     {
+      "key": "浅草寺羽子板市（納めの観音ご縁日）|浅草寺 境内",
+      "title": "浅草寺 羽子板市（納めの観音ご縁日）",
+      "place": "浅草寺 境内",
+      "area": "浅草",
+      "minutes": 75,
+      "from": "2026-12-17",
+      "to": "2026-12-19",
+      "url": "https://www.senso-ji.jp/annual_event/21.html"
+    },
+    {
       "key": "お城EXPO（パシフィコ横浜ノース）|パシフィコ横浜ノースほか",
       "title": "お城EXPO 2026（パシフィコ横浜ノース）",
       "place": "パシフィコ横浜ノースほか",
@@ -692,6 +712,16 @@
       "from": "2026-12-19",
       "to": "2026-12-26",
       "url": "https://www.zwilling.com/on/demandware.static/-/Sites-zwilling-jp-Library/default/dw6ea3c053/images/other/2612_motomachi.pdf"
+    },
+    {
+      "key": "プラネタリウムde双眼鏡体験〜冬の星空〜（相模原市立博物館）|相模原市立博物館 プラネタリウム",
+      "title": "プラネタリウムde双眼鏡体験 〜冬の星空〜（相模原市立博物館）",
+      "place": "相模原市立博物館 プラネタリウム",
+      "area": "相模原（淵野辺）",
+      "minutes": 30,
+      "from": "2026-12-19",
+      "to": "2026-12-19",
+      "url": "https://sagamiharacitymuseum.jp/blog/2026/11/22/%e3%80%8c%e3%83%97%e3%83%a9%e3%83%8d%e3%82%bf%e3%83%aa%e3%82%a6%e3%83%a0de%e5%8f%8c%e7%9c%bc%e9%8f%a1%e4%bd%93%e9%a8%93%ef%bd%9e%e5%8d%97%e5%8d%8a%e7%90%83%e3%81%ae%e6%98%9f%e7%a9%ba%ef%bd%9e%e3%80%8d/"
     },
     {
       "key": "香響曲Scentphony（玉川大学WinterIllumination）|玉川大学・玉川学園キャンパス（大学教育棟2014）",
