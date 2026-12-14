@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "items": [
     {
@@ -835,6 +835,23 @@
       "from": "feed",
       "visited": false,
       "note": "展覧会ごとにオンラインの日時指定券が必要"
+    },
+    {
+      "id": "sagamihara-city-museum",
+      "name": "相模原市立博物館（プラネタリウム）",
+      "category": "tenji",
+      "area": "相模原（淵野辺）",
+      "station": "淵野辺駅",
+      "access": "橋本→淵野辺（JR横浜線 約8分）→南口から神奈中バス 青葉循環「市立博物館前」（左廻り約5分）または徒歩約20分。合計約30分",
+      "minutes": 30,
+      "summary": "相模原の自然と歴史の常設展は無料。2025年にリニューアルしたプラネタリウム（10億個の星を映す）と全天周映画は大人500円。JAXA 相模原キャンパスのすぐ近く。",
+      "best": "雨の日や、冬の夕方に星を見たいとき",
+      "url": "https://sagamiharacitymuseum.jp/guide/",
+      "checkedAt": "2026-12-15",
+      "firstSeen": "2026-12-15",
+      "from": "feed",
+      "visited": false,
+      "note": "月曜・祝日の翌日・12/28〜1/3は休館。プラネタリウムの観覧券は当日券のみ"
     }
   ]
 }
