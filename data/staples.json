@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-15"
+    "updated": "2026-12-16"
   },
   "items": [
     {
@@ -852,6 +852,23 @@
       "from": "feed",
       "visited": false,
       "note": "月曜・祝日の翌日・12/28〜1/3は休館。プラネタリウムの観覧券は当日券のみ"
+    },
+    {
+      "id": "hara-model-railway-museum",
+      "name": "原鉄道模型博物館",
+      "category": "tenji",
+      "area": "横浜駅周辺",
+      "station": "横浜駅",
+      "access": "橋本→横浜（JR横浜線 約45分）→徒歩約5分",
+      "minutes": 55,
+      "summary": "原信太郎が製作・収集した鉄道模型を展示する博物館。館内のジオラマ「いちばんテツモパーク」で模型が走り、季節ごとの企画展示もある。",
+      "best": "冬のクリスマス装飾の時期、雨の日の屋内の行き先",
+      "url": "https://www.hara-mrm.com/",
+      "checkedAt": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "from": "feed",
+      "visited": false,
+      "note": "入館は日時指定券（イープラス・ファミリーマート）"
     }
   ]
 }
