@@ -2303,7 +2303,8 @@
       "caveats": "入館はイープラスかファミリーマートの日時指定券（10:00〜／12:00〜／14:00〜の3枠・上限あり）。トーマスの走行時刻は奇数日・偶数日で異なる（公式の時刻表PDF）。年末年始は休館があるので日程は公式で確認",
       "image": null,
       "foundAt": "2026-12-16",
-      "pick": false
+      "pick": false,
+      "usual": "横浜駅周辺"
     },
     {
       "id": "2026-12-16-hankachi-popup-kirarina-kichijoji",
@@ -2373,7 +2374,8 @@
       "caveats": "終了日は公式未発表。数量限定・なくなり次第終了。店舗により取扱商品が異なる",
       "image": "https://prcdn.freetls.fastly.net/release_image/16051/1868/16051-1868-823917376bc67e003f9eab61efa12892-1200x800.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "foundAt": "2026-12-16",
-      "pick": false
+      "pick": false,
+      "usual": "立川"
     },
     {
       "id": "2026-12-16-lupicia-ichigo-tea",
