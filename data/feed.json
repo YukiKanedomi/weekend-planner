@@ -2446,7 +2446,8 @@
       "caveats": "予約制（公式ページから TableCheck で枠を選ぶ。予約料の有無は公式では未確認）。メニューにカレーライスあり。来店で限定ノベルティあり",
       "image": "https://event.tohakusha.com/madoka-magica-cafe/images/ogp.jpg",
       "foundAt": "2026-12-17",
-      "pick": false
+      "pick": false,
+      "usual": "みなとみらい・中華街"
     },
     {
       "id": "2026-12-17-top-oshogatsu-2027",
@@ -2518,7 +2519,8 @@
       "caveats": "火曜・水曜定休（祝日を除く）。12/29〜1/3は休業。最終入場は終了30分前",
       "image": "https://ycvb.yokohama/img_data/yw12712_1.jpg",
       "foundAt": "2026-12-17",
-      "pick": false
+      "pick": false,
+      "usual": "みなとみらい・中華街"
     }
   ]
 }
