@@ -2483,7 +2483,8 @@
       "caveats": "月曜休館（祝日の場合は翌平日）。年末年始12/29〜1/3は休館",
       "image": null,
       "foundAt": "2026-12-18",
-      "pick": false
+      "pick": false,
+      "usual": "八王子"
     }
   ]
 }
