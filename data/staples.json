@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-16"
+    "updated": "2026-12-18"
   },
   "items": [
     {
@@ -869,6 +869,23 @@
       "from": "feed",
       "visited": false,
       "note": "入館は日時指定券（イープラス・ファミリーマート）"
+    },
+    {
+      "id": "hachioji-rekishi-kyodo-museum",
+      "name": "八王子歴史・郷土ミュージアム",
+      "category": "tenji",
+      "area": "八王子",
+      "station": "八王子駅",
+      "access": "橋本→八王子（JR横浜線 約10分）→南口から徒歩約10分。合計約25分",
+      "minutes": 25,
+      "summary": "2026年に開館した八王子の歴史と暮らしの博物館（桑都の杜）。常設展は一般300円と手ごろで、特別展も開かれます。",
+      "best": "雨の日や、八王子の街ぶらと組み合わせて",
+      "url": "https://museum.sotonomori.jp/",
+      "checkedAt": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "from": "feed",
+      "visited": false,
+      "note": null
     }
   ]
 }
