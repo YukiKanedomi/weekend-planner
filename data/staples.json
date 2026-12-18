@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-18"
+    "updated": "2026-12-19"
   },
   "items": [
     {
@@ -883,6 +883,23 @@
       "url": "https://museum.sotonomori.jp/",
       "checkedAt": "2026-12-18",
       "firstSeen": "2026-12-18",
+      "from": "feed",
+      "visited": false,
+      "note": null
+    },
+    {
+      "id": "sankeien",
+      "name": "三溪園",
+      "category": "kouen",
+      "area": "横浜・本牧",
+      "station": "根岸駅",
+      "access": "橋本→横浜（JR横浜線 約45分）→根岸（JR根岸線 約10分）→市営バス「本牧」下車 徒歩約10分。合計約80分",
+      "minutes": 80,
+      "summary": "古建築が点在する広い日本庭園。梅・桜・紅葉の季節ごとに表情が変わり、夜間開園や正月の建物公開などの催しも多い。",
+      "best": "2月の観梅、11月下旬〜12月の紅葉、正月三が日",
+      "url": "https://www.sankeien.or.jp/",
+      "checkedAt": "2026-12-19",
+      "firstSeen": "2026-11-17",
       "from": "feed",
       "visited": false,
       "note": null
