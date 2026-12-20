@@ -2413,7 +2413,8 @@
       "caveats": "予約制（メールかLINE。12/26・27は12/16から受付）。東京会場の土日は当日券なし。小学生以下は保護者同伴。",
       "image": "https://issueplusdesign.jp/dementia_world/exhibition/images/ogp.jpg?v=20261012",
       "foundAt": "2026-12-21",
-      "pick": false
+      "pick": false,
+      "usual": "町田"
     },
     {
       "id": "2026-12-21-ff40th-exhibition-tohaku",
