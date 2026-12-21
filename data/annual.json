@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-21"
+    "updated": "2026-12-22"
   },
   "items": [
     {
@@ -12,6 +12,16 @@
       "from": "2027-01-01",
       "to": "2027-01-03",
       "url": "https://www.sankeien.or.jp/event/10862/"
+    },
+    {
+      "key": "八王子八福神めぐり（元日〜/）|八王子市内の8か寺（了法寺・信松院・本立寺・善龍寺ほか）",
+      "title": "八王子 八福神めぐり 2027（元日〜1/10）",
+      "place": "八王子市内の8か寺（了法寺・信松院・本立寺・善龍寺ほか）",
+      "area": "八王子",
+      "minutes": 25,
+      "from": "2027-01-01",
+      "to": "2027-01-10",
+      "url": "https://hachihukujin.net/r9-new-years-information/"
     },
     {
       "key": "TOPのお正月（東京都写真美術館・/〜はつの展覧会が観覧無料）|東京都写真美術館（恵比寿ガーデンプレイス内）",
@@ -44,6 +54,16 @@
       "url": "https://www.nao.ac.jp/astro/sky/2027/01-topics03.html"
     },
     {
+      "key": "武蔵野美術大学卒業・修了制作展（鷹の台キャンパス）|武蔵野美術大学 鷹の台キャンパス",
+      "title": "武蔵野美術大学 卒業・修了制作展（鷹の台キャンパス）",
+      "place": "武蔵野美術大学 鷹の台キャンパス",
+      "area": "小平",
+      "minutes": 75,
+      "from": "2027-01-14",
+      "to": "2027-01-17",
+      "url": "https://www.musabi.ac.jp/topics/20261203_03_01/"
+    },
+    {
       "key": "TIGER&BUNNY企画展ずっと相棒。（東京アニメセンター渋谷）|東京アニメセンター in DNP PLAZA SHIBUYA（渋谷モディ 2F）",
       "title": "TIGER & BUNNY 企画展 ずっと相棒。（東京アニメセンター 渋谷）",
       "place": "東京アニメセンター in DNP PLAZA SHIBUYA（渋谷モディ 2F）",
@@ -62,6 +82,16 @@
       "from": "2027-01-23",
       "to": "2027-01-23",
       "url": "https://www.promax.co.jp/zelda40thconcert"
+    },
+    {
+      "key": "高尾山ムササビ観察会「ムササビ・アカデミーnight」（抽選・応募は/〜）|高尾山1号路（集合は高尾599ミュージアム）",
+      "title": "高尾山 ムササビ観察会「ムササビ・アカデミーnight」（抽選・応募は12/25〜29）",
+      "place": "高尾山1号路（集合は高尾599ミュージアム）",
+      "area": "高尾",
+      "minutes": 35,
+      "from": "2027-01-23",
+      "to": "2027-01-23",
+      "url": "https://www.takao599museum.jp/information/news/3561/"
     },
     {
       "key": "小編成オーケストラで奏でるHollowKnightの調べ（三鷹市芸術文化センター風のホール）|三鷹市芸術文化センター 風のホール",
@@ -784,6 +814,26 @@
       "url": "https://yokohama-minatomiraihall.jp/concert/archive/recommend/2026/12/4720.html"
     },
     {
+      "key": ".EPISODE「DrawtheMoments」（GinzaSonyPark）|Ginza Sony Park B1",
+      "title": "80. EPISODE 2「Draw the Moments」（Ginza Sony Park）",
+      "place": "Ginza Sony Park B1",
+      "area": "銀座",
+      "minutes": 60,
+      "from": "2026-12-23",
+      "to": "2027-01-20",
+      "url": "https://www.ginzasonypark.com/activity/031/"
+    },
+    {
+      "key": "横浜ナイトフラワーズ/・大みそかの分間花火|横浜港（12/24は新港ふ頭、12/31は新港ふ頭・大さん橋）",
+      "title": "横浜ナイトフラワーズ 12/24・大みそかの5分間花火",
+      "place": "横浜港（12/24は新港ふ頭、12/31は新港ふ頭・大さん橋）",
+      "area": "みなとみらい",
+      "minutes": 60,
+      "from": "2026-12-24",
+      "to": "2026-12-31",
+      "url": "https://www.yokohama-nightflowers.com/"
+    },
+    {
       "key": "年でいちばん地球に近い満月（/クリスマスイブの夜）|空の暗い、見晴らしのよい場所（場所は自由）",
       "title": "2026年でいちばん地球に近い満月（12/24 クリスマスイブの夜）",
       "place": "空の暗い、見晴らしのよい場所（場所は自由）",
@@ -822,6 +872,16 @@
       "from": "2026-12-26",
       "to": "2027-01-07",
       "url": "https://www.showakinen-koen.jp/event/77016/"
+    },
+    {
+      "key": "高尾山大みそか〜元日のケーブルカー終夜運転|高尾山ケーブルカー（高尾登山電鉄）",
+      "title": "高尾山 大みそか〜元日のケーブルカー終夜運転",
+      "place": "高尾山ケーブルカー（高尾登山電鉄）",
+      "area": "高尾",
+      "minutes": 30,
+      "from": "2026-12-31",
+      "to": "2027-01-03",
+      "url": "https://www.takaotozan.co.jp/info/detail.php?q=info6b1b37d31cbbc"
     }
   ]
 }

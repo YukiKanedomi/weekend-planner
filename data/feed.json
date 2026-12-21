@@ -2487,7 +2487,8 @@
       "foundAt": "2026-12-22",
       "pick": false,
       "scoop": "local",
-      "reacted": true
+      "reacted": true,
+      "usual": "八王子"
     },
     {
       "id": "2026-12-22-yokohama-night-flowers-yearend",
@@ -2521,7 +2522,8 @@
       "caveats": "12/24は雨の予報（12/22時点）。天候で中止の場合があり、当日14:00と18:00に公式サイトで可否を発表予定。5分で終わるので早めに到着を。風向きにより燃えかすが降ることがある。",
       "image": "https://www.yokohama-nightflowers.com/img/slideimg03.jpg",
       "foundAt": "2026-12-22",
-      "pick": false
+      "pick": false,
+      "usual": "みなとみらい・中華街"
     },
     {
       "id": "2026-12-22-hachioji-hachifukujin-2027",
@@ -2557,7 +2559,8 @@
       "image": null,
       "foundAt": "2026-12-22",
       "pick": false,
-      "scoop": "local"
+      "scoop": "local",
+      "usual": "八王子"
     },
     {
       "id": "2026-12-22-takao-cable-newyear-2027",
@@ -2629,7 +2632,8 @@
       "caveats": "基本予約制（公式サイト・アプリから）。空き状況は未確認。12/28〜1/5は利用料金が変わる案内があり、コラボルームの料金への影響は未確認。特典はなくなり次第終了。「町田ジョルナ店」とは別の店。",
       "image": "https://www.round1.co.jp/common/img/items/madeinabyss.jpg",
       "foundAt": "2026-12-22",
-      "pick": false
+      "pick": false,
+      "usual": "町田"
     },
     {
       "id": "2026-12-22-ginza-sony-park-80-episode2",
