@@ -2703,7 +2703,8 @@
       "caveats": "時間と内容は天候などで変わることがある。中止の場合は公式サイトなどで告知。飲食・酒類の出店の有無は公式ページに記載なし（未確認）",
       "image": "https://static.wixstatic.com/media/04a2c4_08e0642a166e46a49494e7c2c52c5d5e~mv2.jpg/v1/fill/w_1280,h_720,al_c/04a2c4_08e0642a166e46a49494e7c2c52c5d5e~mv2.jpg",
       "foundAt": "2026-12-23",
-      "pick": false
+      "pick": false,
+      "usual": "みなとみらい・中華街"
     },
     {
       "id": "2026-12-23-yamaha-kaguyahime-popup-shibuya",
@@ -2738,7 +2739,8 @@
       "caveats": "シアターは1/17まで事前予約制（希望日の前日までに公式サイトで申込）、1/18以降の参加方法は1/15までに公式で案内。講座は開催日限定・各回4名で、当日12:00から整理券を先着配布。混雑時は入場制限あり",
       "image": "https://www.yamaha.com/ja/about/experience/yamaha-sound-crossing-shibuya/event/2026/261227-270131-01/images/ogp.png",
       "foundAt": "2026-12-23",
-      "pick": false
+      "pick": false,
+      "usual": "渋谷・原宿"
     },
     {
       "id": "2026-12-23-kameya-ichigo-daifuku",
