@@ -1,7 +1,7 @@
 {
   "meta": {
     "area": "橋本駅起点",
-    "updated": "2026-12-22T07:00:00+09:00",
+    "updated": "2026-12-23T07:00:00+09:00",
     "reactions": [
       {
         "date": "2026-12-22",
@@ -351,41 +351,6 @@
       },
       "caveats": "公式ページに当日券・雨天時の記載なし。チケットは公式から外部サイト（KKday）で購入できる。",
       "image": null,
-      "foundAt": "2026-11-05",
-      "pick": false
-    },
-    {
-      "id": "2026-11-05-royce-advent-calendar",
-      "type": "food",
-      "title": "ロイズ アドベントカレンダー 2026",
-      "summary": "12月の1日〜24日に毎日扉を開けて、チョコレート菓子を楽しむ期間・数量限定品。24種・計42個入りで、小物が入った扉もある。約1/100の確率でゴールド版のシマエナガ＆テディベアが入る。",
-      "when": {
-        "from": "2026-11-04",
-        "to": "2026-12-22",
-        "ongoing": true,
-        "text": "11/4(水)発売・通販の注文は12/22(火)まで"
-      },
-      "place": {
-        "name": "ロイズ公式オンラインショップ（通販）",
-        "area": "通販"
-      },
-      "access": "公式オンラインショップ（直営店の取扱いは北海道内の店舗のみ）",
-      "minutes": null,
-      "price": "3,780円（税込・調査日時点）",
-      "tags": [
-        "チョコ",
-        "クリスマス",
-        "数量限定",
-        "おうち時間"
-      ],
-      "why": "スイーツの好みに効く。12月の毎日、ふたりで開ける小さな楽しみになる。",
-      "source": {
-        "url": "https://prtimes.jp/main/html/rd/p/000000883.000033166.html",
-        "name": "ロイズコンフェクト プレスリリース（PR TIMES）",
-        "checkedAt": "2026-11-05"
-      },
-      "caveats": "数量限定で、なくなり次第終了。通販のお届け希望日は11/7〜12/26。1人10個まで。",
-      "image": "https://prcdn.freetls.fastly.net/release_image/33166/883/33166-883-8db627a1e1b668f3fe1d096b6c7ae890-1000x600.jpg",
       "foundAt": "2026-11-05",
       "pick": false
     },
@@ -1119,78 +1084,6 @@
       "image": null,
       "foundAt": "2026-12-02",
       "pick": false
-    },
-    {
-      "id": "2026-12-02-mmh-christmas-pipeorgan-2026",
-      "type": "event",
-      "title": "クリスマス・パイプオルガン・コンサート2026（横浜みなとみらいホール）",
-      "summary": "みなとみらいホールのパイプオルガン「ルーシー」とトランペットの1時間のクリスマス公演。「そりすべり」「戦場のメリークリスマス」などをオルガン山口綾規さんの編曲で。終演後はイルミネーションの街歩きにつなげられる。",
-      "when": {
-        "from": "2026-12-22",
-        "to": "2026-12-22",
-        "text": "12/22(火) 18:00開演（17:20開場・19:00終演予定）"
-      },
-      "place": {
-        "name": "横浜みなとみらいホール 大ホール",
-        "area": "みなとみらい",
-        "station": "みなとみらい駅"
-      },
-      "access": "橋本→横浜（JR横浜線 約45分）→みなとみらい（みなとみらい線 約4分）＋徒歩約5分。合計約60分",
-      "minutes": 60,
-      "price": "全席指定 一般3,000円",
-      "tags": [
-        "パイプオルガン",
-        "クリスマス",
-        "夜あそび",
-        "みなとみらい"
-      ],
-      "why": "wishlist の未実施「パイプオルガン」に効き、終演後はみなとみらいのイルミ（夜あそび）にそのまま続けられる。",
-      "source": {
-        "url": "https://yokohama-minatomiraihall.jp/concert/archive/recommend/2026/12/4720.html",
-        "name": "横浜みなとみらいホール 公式",
-        "checkedAt": "2026-12-02"
-      },
-      "caveats": "平日（火曜）夜の公演。チケットの購入が必要（ホールのチケットセンター・チケットぴあ。残席は公式で確認）。未就学児は入場不可",
-      "image": "https://yokohama-minatomiraihall.jp/static/concertpr/4720/BDMA6IKIyr-k.jpg?20260521",
-      "foundAt": "2026-12-02",
-      "pick": false,
-      "usual": "みなとみらい・中華街"
-    },
-    {
-      "id": "2026-12-03-yokohama-takashimaya-xmas-festival",
-      "type": "food",
-      "title": "YOKOHAMA TAKASHIMAYA CHRISTMAS FESTIVAL（横浜高島屋 8階）",
-      "summary": "横浜高島屋8階の特設会場で開く14日間のクリスマスの食の催し。シュトーレン、スコーン、実演のスウィートポテト、名作絵本のクッキー缶、おさるのジョージの人形焼きなどが並び、週替わりで出店が入れ替わる。",
-      "when": {
-        "from": "2026-12-09",
-        "to": "2026-12-22",
-        "text": "12/9(水)〜12/22(火)（最終日は17:00閉場）"
-      },
-      "place": {
-        "name": "横浜高島屋 8階 特設会場",
-        "area": "横浜駅周辺",
-        "station": "横浜駅"
-      },
-      "access": "橋本→横浜（JR横浜線 約50分。東神奈川で京浜東北線に乗り換える場合あり）→西口すぐ。合計約55分",
-      "minutes": 55,
-      "price": null,
-      "tags": [
-        "スイーツ",
-        "パン",
-        "クリスマス",
-        "百貨店催事"
-      ],
-      "why": "パン・スイーツ巡りの好みに合う。屋内なので雨の週末の切り替え先にもなる。",
-      "source": {
-        "url": "https://www.takashimaya.co.jp/yokohama/topics/christmas_festival_food",
-        "name": "横浜高島屋（公式）",
-        "checkedAt": "2026-12-03"
-      },
-      "caveats": "出店は1週目（12/9〜15）と2週目（12/16〜22）で入れ替わる。一部の店はWEB事前予約の受付あり。数量限定品は売り切れあり。クラフトビールの出店あり（酒類は一部）。",
-      "image": "https://www.takashimaya.co.jp/image/1124pickup_christmasfestival.png",
-      "foundAt": "2026-12-03",
-      "pick": false,
-      "usual": "横浜駅周辺"
     },
     {
       "id": "2026-12-03-osanbashi-photogenic-illumination",
@@ -2742,6 +2635,180 @@
       "foundAt": "2026-12-22",
       "pick": false,
       "scoop": "staple"
+    },
+    {
+      "id": "2026-12-23-jindai-shinshun-concert-2027",
+      "type": "event",
+      "title": "神代植物公園 新春コンサート（1/2 津軽三味線・1/3 和楽器）",
+      "summary": "芝生広場で聴く邦楽の演奏会。1/2は津軽三味線の小山兄弟、1/3は尺八や琵琶の和楽器ユニット「一張一弛」が出演する。各回約30分。",
+      "when": {
+        "from": "2027-01-02",
+        "to": "2027-01-03",
+        "text": "1/2(土)・1/3(日) 11:15〜／14:15〜（各回約30分）"
+      },
+      "place": {
+        "name": "神代植物公園 芝生広場",
+        "area": "調布・深大寺",
+        "station": "調布駅"
+      },
+      "access": "橋本→調布（京王相模原線 約30分）→神代植物公園方面（京王バス 約15分）。合計約45分",
+      "minutes": 45,
+      "price": "入園料 一般500円・65歳以上250円（コンサート料金の記載は公式に無し。調査日時点）",
+      "tags": [
+        "正月",
+        "和楽器",
+        "公園さんぽ"
+      ],
+      "why": "30分の演奏なので、公園の散策や深大寺の門前歩きと無理なく組み合わせられる。",
+      "source": {
+        "url": "https://www.tokyo-park.or.jp/special/shogatsu/jindai.html",
+        "name": "東京都公園協会（公式）",
+        "checkedAt": "2026-12-23"
+      },
+      "caveats": "雨天時は植物会館集会室で実施予定。予約不要で、時間に芝生広場へ行けば参加できる。12/29〜1/1は休園。屋外なので防寒を",
+      "image": "https://www.tokyo-park.or.jp/special/assets/jindai_concert.jpg",
+      "scoop": "staple",
+      "foundAt": "2026-12-23",
+      "pick": false
+    },
+    {
+      "id": "2026-12-23-yokohama-dezome-2027",
+      "type": "event",
+      "title": "横浜消防出初式2027（横浜赤レンガ倉庫・象の鼻パーク周辺）",
+      "summary": "古式消防演技、消防音楽隊のドリル演技、消防総合訓練、航空救助訓練などを港で見られる新春の行事。11:00からと13:15からの2部構成で、それぞれ一斉放水がある。",
+      "when": {
+        "from": "2027-01-10",
+        "to": "2027-01-10",
+        "text": "1/10(日) 10:00〜15:00（小雨決行）"
+      },
+      "place": {
+        "name": "横浜赤レンガ倉庫 イベント広場・象の鼻パーク周辺",
+        "area": "みなとみらい",
+        "station": "馬車道駅／日本大通り駅"
+      },
+      "access": "橋本→桜木町（JR横浜線直通 約55分）→徒歩。合計約70分",
+      "minutes": 70,
+      "price": "入場無料（調査日時点）",
+      "tags": [
+        "正月",
+        "港さんぽ",
+        "写真"
+      ],
+      "why": "一斉放水やヘリコプターの救助訓練は年に一度の眺めで、港の写真さんぽとも相性がよい。",
+      "source": {
+        "url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw5084",
+        "name": "横浜市観光情報サイト（公式）",
+        "checkedAt": "2026-12-23"
+      },
+      "caveats": "時間と内容は天候などで変わることがある。中止の場合は公式サイトなどで告知。飲食・酒類の出店の有無は公式ページに記載なし（未確認）",
+      "image": "https://static.wixstatic.com/media/04a2c4_08e0642a166e46a49494e7c2c52c5d5e~mv2.jpg/v1/fill/w_1280,h_720,al_c/04a2c4_08e0642a166e46a49494e7c2c52c5d5e~mv2.jpg",
+      "foundAt": "2026-12-23",
+      "pick": false
+    },
+    {
+      "id": "2026-12-23-yamaha-kaguyahime-popup-shibuya",
+      "type": "event",
+      "title": "『超かぐや姫！』× ヤマハ「RE CREATION STORE POPUP」（渋谷）",
+      "summary": "アニメ映画の世界を音楽で楽しむ体験イベント。VRヘッドセットと立体音響でライブ場面を観る約5分のシアター、劇中曲で歌のパートを作る約30〜40分の講座、コラボカフェがある。",
+      "when": {
+        "from": "2026-12-27",
+        "to": "2027-01-31",
+        "ongoing": true,
+        "text": "12/27(日)〜2027/1/31(日) 12:00〜20:00。火曜定休（祝日を除く）、12/29〜1/5は休業"
+      },
+      "place": {
+        "name": "Yamaha Sound Crossing Shibuya",
+        "area": "渋谷",
+        "station": "渋谷駅"
+      },
+      "access": "橋本→明大前（京王線 約40分）→渋谷（京王井の頭線 約10分）。合計約55分",
+      "minutes": 55,
+      "price": "入場無料（カフェメニューは有料。調査日時点）",
+      "tags": [
+        "アニメ",
+        "音楽体験",
+        "雨でもOK"
+      ],
+      "why": "音楽制作ソフトに触れて歌のパートを作る講座は、機材も会場で用意される。無料で試せるものづくり体験。",
+      "source": {
+        "url": "https://www.yamaha.com/ja/about/experience/yamaha-sound-crossing-shibuya/event/2026/261227-270131-01/",
+        "name": "ヤマハ公式",
+        "checkedAt": "2026-12-23"
+      },
+      "caveats": "シアターは1/17まで事前予約制（希望日の前日までに公式サイトで申込）、1/18以降の参加方法は1/15までに公式で案内。講座は開催日限定・各回4名で、当日12:00から整理券を先着配布。混雑時は入場制限あり",
+      "image": "https://www.yamaha.com/ja/about/experience/yamaha-sound-crossing-shibuya/event/2026/261227-270131-01/images/ogp.png",
+      "foundAt": "2026-12-23",
+      "pick": false
+    },
+    {
+      "id": "2026-12-23-kameya-ichigo-daifuku",
+      "type": "food",
+      "title": "亀屋万年堂「いちご大福」（1月限定・直販14店舗）",
+      "summary": "静岡生まれの苺「紅ほっぺ」を、北海道十勝産小豆のこしあん「淡雪あん」と柔らかな餅で包んだ大福。元日から1月いっぱいの数量限定。",
+      "when": {
+        "from": "2027-01-01",
+        "to": "2027-01-31",
+        "ongoing": true,
+        "text": "1/1(金)〜1/31(日)・数量限定"
+      },
+      "place": {
+        "name": "亀屋万年堂 中山店ほか直販店",
+        "area": "中山",
+        "station": "中山駅"
+      },
+      "access": "橋本→中山（JR横浜線 約30分）。合計約30分＋駅から徒歩",
+      "minutes": 35,
+      "price": "1個 324円（税込・調査日時点）",
+      "tags": [
+        "いちご",
+        "和菓子",
+        "数量限定"
+      ],
+      "why": "横浜へ出かけた帰りに横浜線の途中で寄れる、季節の和菓子。",
+      "source": {
+        "url": "https://prtimes.jp/main/html/rd/p/000000014.000122471.html",
+        "name": "亀屋万年堂 プレスリリース（PR TIMES）",
+        "checkedAt": "2026-12-23"
+      },
+      "caveats": "売り切れの場合あり。中山店の1/1〜1/3は9:30〜17:30の短縮営業。取扱い14店舗の店名はリリースに記載が無いため、行く前に店へ確認を",
+      "image": "https://prcdn.freetls.fastly.net/release_image/122471/14/122471-14-443a091bf168b0141c1030432eb0ba53-3673x2623.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "foundAt": "2026-12-23",
+      "pick": false
+    },
+    {
+      "id": "2026-12-23-seven-cream-daifuku-beni",
+      "type": "food",
+      "title": "セブン‐イレブン「クリーム大福BIG 紅」（年末年始限定）",
+      "summary": "いちごミルクのような口どけのいちごクリームを、柔らかい餅生地で包んだ大きな大福。年末年始限定の商品で、ミルククリームの「白」も12/26から順次発売される。",
+      "when": {
+        "from": "2026-12-28",
+        "to": "2027-01-13",
+        "open": true,
+        "text": "12/28(月)以降順次発売・年末年始限定"
+      },
+      "place": {
+        "name": "セブン‐イレブン各店",
+        "area": "橋本",
+        "station": "橋本駅"
+      },
+      "access": "橋本駅周辺の各店舗（取扱いは店舗により異なる）",
+      "minutes": 5,
+      "price": "311.04円（税込・調査日時点）",
+      "tags": [
+        "いちご",
+        "コンビニ",
+        "年末年始限定"
+      ],
+      "why": "紅と白をそろえて、家で過ごすお正月のおやつにできる。",
+      "source": {
+        "url": "https://www.sej.co.jp/products/a/item/112817/kanto/",
+        "name": "セブン‐イレブン公式",
+        "checkedAt": "2026-12-23"
+      },
+      "caveats": "終了日は公式未発表。順次発売のため、店により並ぶ日が異なる",
+      "image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/112817/78000FF71C308EAEFCA645C7B40E3459.jpg",
+      "foundAt": "2026-12-23",
+      "pick": false
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-19"
+    "updated": "2026-12-23"
   },
   "items": [
     {
@@ -903,6 +903,23 @@
       "from": "feed",
       "visited": false,
       "note": null
+    },
+    {
+      "id": "parthenon-tama-museum",
+      "name": "パルテノン多摩ミュージアム",
+      "category": "tenji",
+      "area": "多摩センター",
+      "station": "多摩センター駅",
+      "access": "橋本→多摩センター（京王相模原線 約10分）→徒歩約5分",
+      "minutes": 15,
+      "summary": "多摩の地形、多摩川と谷戸のくらし、多摩ニュータウン開発による変化を紹介する「多摩・発見コーナー」がある展示室。企画展も開かれる。10:00〜17:30。",
+      "best": "雨の日の屋内の行き先、多摩センターの街歩きの途中",
+      "url": "https://www.parthenon.or.jp/museum",
+      "checkedAt": "2026-12-23",
+      "firstSeen": "2026-12-23",
+      "from": "feed",
+      "visited": false,
+      "note": "12/29〜1/3と館の休館日は休み。企画展「富澤家日記の世界」は2027/5/23まで入場無料（2/16・17は休館）"
     }
   ]
 }
