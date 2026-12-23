@@ -2773,7 +2773,8 @@
       "caveats": "要チケット（一般販売中。ホールのチケットセンター・チケットぴあなど）。残席は未確認。平日の夜の公演。オルガン以外にピアノ・ヴァイオリンの曲とトークもある。未就学児は入場不可。",
       "image": "https://yokohama-minatomiraihall.jp/static/concertpr/4641/whDCWYjNj_-k.jpg?20260521",
       "foundAt": "2026-12-24",
-      "pick": false
+      "pick": false,
+      "usual": "みなとみらい・中華街"
     },
     {
       "id": "2026-12-24-undertale-museum-ikebukuro",
@@ -2877,7 +2878,8 @@
       "caveats": "終了日は公式未発表。店により取扱商品が異なり、町田店の在庫は未確認。町田店は1/1・1/2が休業。",
       "image": "https://prcdn.freetls.fastly.net/release_image/70824/782/70824-782-f8bd82613b05978ebab9847088f1cbe5-1000x508.png",
       "foundAt": "2026-12-24",
-      "pick": false
+      "pick": false,
+      "usual": "町田"
     },
     {
       "id": "2026-12-24-yakushiike-shishimai-2027",
@@ -2912,7 +2914,8 @@
       "image": null,
       "foundAt": "2026-12-24",
       "pick": false,
-      "scoop": "staple"
+      "scoop": "staple",
+      "usual": "町田"
     },
     {
       "id": "2026-12-24-osanbashi-asuka3-miokuri",
@@ -2947,7 +2950,8 @@
       "image": null,
       "foundAt": "2026-12-24",
       "pick": false,
-      "scoop": "staple"
+      "scoop": "staple",
+      "usual": "みなとみらい・中華街"
     },
     {
       "id": "2026-12-24-hashimoto-dvorak-czech-concert",
