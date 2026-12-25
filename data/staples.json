@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-25"
+    "updated": "2026-12-26"
   },
   "items": [
     {
@@ -937,6 +937,23 @@
       "from": "feed",
       "visited": false,
       "note": "2026年12月21日にリニューアルオープン"
+    },
+    {
+      "id": "minamimachida-grandberry-park",
+      "name": "南町田グランベリーパーク",
+      "category": "shop",
+      "area": "南町田",
+      "station": "南町田グランベリーパーク駅",
+      "access": "橋本→長津田（JR横浜線 約25分）→南町田グランベリーパーク（東急田園都市線 約5分）。合計約35分",
+      "minutes": 35,
+      "summary": "駅直結で、アウトレットや飲食店、映画館、スヌーピーミュージアムがそろう。隣は鶴間公園で、買い物と公園さんぽを一緒にできる。営業は10:00〜20:00（一部店舗を除く。2026年12月調査時点）。",
+      "best": null,
+      "url": "https://gbp.minamimachida-grandberrypark.com/",
+      "checkedAt": "2026-12-26",
+      "firstSeen": "2026-11-10",
+      "from": "feed",
+      "visited": false,
+      "note": null
     }
   ]
 }
