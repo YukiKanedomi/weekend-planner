@@ -2831,7 +2831,8 @@
       "caveats": "要予約・定員40名。チケットは公式販売サイト（ticket.at-yokohama.net）で1/16(土)21時まで、売り切れ次第終了。天候不良などで中止の場合あり（中止連絡は当日メール）。払い戻しは手数料1枚400円。6:10集合のため、所要から逆算すると橋本を5時ごろに出る計算（始発の時刻は乗換案内で確認を）",
       "image": "https://www.at-yokohama.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Mjc4MDkxLCJwdXIiOiJibG9iX2lkIn19--e4a60c2485c43a8b558b54311bf23382212888fa/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpdCI6WzEwMjQsbnVsbF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--359f652ca37a010ad80801bcd20c95f2497fe829/IMG_2951.jpeg",
       "foundAt": "2026-12-30",
-      "pick": false
+      "pick": false,
+      "usual": "みなとみらい・中華街"
     },
     {
       "id": "2026-12-30-chinatown-shunsetsu-touka-2027",
@@ -2867,7 +2868,8 @@
       "caveats": "週末の夜は混雑しやすい。横浜市観光情報サイトの本文には「2/20(土)まで」の記載もあり、主催の公式ページ（2/24まで）と食い違う",
       "image": null,
       "foundAt": "2026-12-30",
-      "pick": false
+      "pick": false,
+      "usual": "みなとみらい・中華街"
     },
     {
       "id": "2026-12-30-yamate234-chikuonki-concert",
@@ -2903,7 +2905,8 @@
       "image": null,
       "foundAt": "2026-12-30",
       "scoop": "staple",
-      "pick": false
+      "pick": false,
+      "usual": "みなとみらい・中華街"
     },
     {
       "id": "2026-12-30-godiva-meets-pikmin",
