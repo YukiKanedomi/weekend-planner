@@ -2904,7 +2904,8 @@
       "caveats": "価格は発表に書かれていない。会場限定の新作5種は AGNI の公式オンラインストアでも同じ期間に販売。",
       "image": "https://prcdn.freetls.fastly.net/release_image/196967/1/196967-1-62e2bae29f503a9df0ffb9bb9c1fe449-1728x2160.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "foundAt": "2026-12-31",
-      "pick": false
+      "pick": false,
+      "usual": "渋谷・原宿"
     },
     {
       "id": "2026-12-31-tableware-festival-2027",
