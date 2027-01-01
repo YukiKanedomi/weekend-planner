@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-26"
+    "updated": "2027-01-02"
   },
   "items": [
     {
@@ -951,6 +951,23 @@
       "url": "https://gbp.minamimachida-grandberrypark.com/",
       "checkedAt": "2026-12-26",
       "firstSeen": "2026-11-10",
+      "from": "feed",
+      "visited": false,
+      "note": null
+    },
+    {
+      "id": "tama-zoo",
+      "name": "多摩動物公園",
+      "category": "animal",
+      "area": "多摩動物公園",
+      "station": "多摩動物公園駅",
+      "access": "橋本→多摩動物公園 約30分（京王線・多摩モノレール。公式の案内）",
+      "minutes": 30,
+      "summary": "丘陵に広がる都立の動物園。ライオンバスやタイリクオオカミ、コアラなど、園内を歩きながらたくさんの動物に会える。9:30〜17:00（入園は16:00まで）、水曜休園、一般600円（2027年1月調査時点）。",
+      "best": null,
+      "url": "https://www.tokyo-zoo.net/zoo/tama/",
+      "checkedAt": "2027-01-02",
+      "firstSeen": "2027-01-02",
       "from": "feed",
       "visited": false,
       "note": null
