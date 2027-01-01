@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
   },
   "items": [
     {
@@ -242,6 +242,16 @@
       "from": "2027-01-22",
       "to": "2027-02-28",
       "url": "https://tokyoanimecenter.jp/event/tigerandbunny/"
+    },
+    {
+      "key": "ZOKEI展（東京造形大学卒業研究・卒業制作展／大学院修士論文・修士制作展）|東京造形大学（八王子市宇津貫町）",
+      "title": "ZOKEI展（東京造形大学 卒業研究・卒業制作展／大学院 修士論文・修士制作展）",
+      "place": "東京造形大学（八王子市宇津貫町）",
+      "area": "八王子",
+      "minutes": 15,
+      "from": "2027-01-22",
+      "to": "2027-01-24",
+      "url": "https://www.zokei.ac.jp/campuslife/zokeiten/"
     },
     {
       "key": "ゼルダの伝説周年コンサート東京公演（東京ガーデンシアター）|東京ガーデンシアター",
